@@ -7,3 +7,5 @@ class HelloTest(test.Base):
 # Code optimized
 
 # Code optimized
+
+# Code optimized
